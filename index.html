@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Typing Speed Test</h1>
+
+    <div class="controls">
+      <label for="duration">Duration:</label>
+      <select id="duration">
+        <option value="15">15s</option>
+        <option value="30" selected>30s</option>
+        <option value="60">60s</option>
+      </select>
+
+      <button id="startBtn">Start</button>
+      <button id="restartBtn" disabled>Restart</button>
+    </div>
+
+    <section class="test-area">
+      <div id="prompt" class="prompt">Press Start to begin — a sentence will appear here.</div>
+
+      <textarea id="input" placeholder="Type here..." rows="3" disabled></textarea>
+
+      <div class="stats-row">
+        <div class="stat"><strong>Time:</strong> <span id="time">0</span>s</div>
+        <div class="stat"><strong>WPM:</strong> <span id="wpm">0</span></div>
+        <div class="stat"><strong>Accuracy:</strong> <span id="accuracy">0</span>%</div>
+        <div class="stat"><strong>Errors:</strong> <span id="errors">0</span></div>
+      </div>
+
+      <div class="final" id="final" hidden>
+        <h3>Results</h3>
+        <p><strong>Final WPM:</strong> <span id="finalWpm"></span></p>
+        <p><strong>Accuracy:</strong> <span id="finalAcc"></span>%</p>
+        <p><strong>Characters:</strong> <span id="finalChars"></span></p>
+        <p><strong>Errors:</strong> <span id="finalErrors"></span></p>
+        <p><strong>Best WPM (for this duration):</strong> <span id="bestWpm">—</span></p>
+      </div>
+    </section>
+
+    <footer class="footer">Tip: keep a steady rhythm — accuracy matters as much as speed.</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
